@@ -1,0 +1,85 @@
+claude,problem-01-tokenizer-regression,1,0,1,355309,2605,true,58,2078
+claude,problem-01-tokenizer-regression,2,0,1,308512,1961,true,52,1784
+claude,problem-01-tokenizer-regression,3,0,1,287567,1844,true,47,1839
+codex,problem-01-tokenizer-regression,1,0,1,56158,1056,true,17,13000
+codex,problem-01-tokenizer-regression,2,0,1,37674,772,true,10,8809
+codex,problem-01-tokenizer-regression,3,0,1,46999,1135,true,13,8839
+qwen,problem-01-tokenizer-regression,1,0,1,170272,1525,true,30,20808
+qwen,problem-01-tokenizer-regression,2,0,1,190150,1458,true,30,23001
+qwen,problem-01-tokenizer-regression,3,0,1,276074,1976,true,39,30259
+opencode,problem-01-tokenizer-regression,1,0,1,71555,1040,true,19,26220
+opencode,problem-01-tokenizer-regression,2,0,1,81065,935,true,17,30496
+opencode,problem-01-tokenizer-regression,3,0,1,71437,632,true,15,23091
+pi,problem-01-tokenizer-regression,1,0,1,112549,4678,true,48,4468033
+pi,problem-01-tokenizer-regression,2,0,1,25498,1372,true,22,1471032
+pi,problem-01-tokenizer-regression,3,0,1,23508,1150,true,24,1434027
+claude,problem-02-shell-command-injection,1,0,1,383364,2700,true,62,2012
+claude,problem-02-shell-command-injection,2,1,0,484514,3672,true,79,3000
+claude,problem-02-shell-command-injection,3,0,1,337101,2396,true,55,2787
+codex,problem-02-shell-command-injection,1,0,1,81109,1585,true,26,16651
+codex,problem-02-shell-command-injection,2,0,1,60583,1529,true,20,12914
+codex,problem-02-shell-command-injection,3,0,1,41543,1133,true,15,9209
+qwen,problem-02-shell-command-injection,1,0,1,168996,1730,true,35,22164
+qwen,problem-02-shell-command-injection,2,0,1,426395,2703,true,57,45725
+qwen,problem-02-shell-command-injection,3,0,1,481204,4067,true,72,54719
+opencode,problem-02-shell-command-injection,1,0,1,92855,1362,true,45,50441
+opencode,problem-02-shell-command-injection,2,0,1,198136,2446,true,44,72134
+opencode,problem-02-shell-command-injection,3,0,1,56680,904,true,37,22347
+pi,problem-02-shell-command-injection,1,0,1,54474,1807,true,25,1387427
+pi,problem-02-shell-command-injection,2,1,0,46845,1899,true,28,1451439
+pi,problem-02-shell-command-injection,3,0,1,50096,2579,true,29,3166149
+claude,problem-03-cross-platform-task-path,1,0,1,263837,1760,true,46,1302
+claude,problem-03-cross-platform-task-path,2,0,1,375323,2594,true,71,2189
+claude,problem-03-cross-platform-task-path,3,0,1,242628,1719,true,48,2237
+codex,problem-03-cross-platform-task-path,1,0,1,109114,1254,true,27,19541
+codex,problem-03-cross-platform-task-path,2,0,1,103201,1838,true,28,15303
+codex,problem-03-cross-platform-task-path,3,0,1,85361,1751,true,24,18033
+qwen,problem-03-cross-platform-task-path,1,0,1,168816,1382,true,32,20147
+qwen,problem-03-cross-platform-task-path,2,0,1,188248,1412,true,33,21588
+qwen,problem-03-cross-platform-task-path,3,0,1,188956,1546,true,34,21914
+opencode,problem-03-cross-platform-task-path,1,0,1,91067,1419,true,25,31152
+opencode,problem-03-cross-platform-task-path,2,0,1,93308,1603,true,51,40884
+opencode,problem-03-cross-platform-task-path,3,0,1,68824,1021,true,20,21568
+pi,problem-03-cross-platform-task-path,1,0,1,27935,943,true,19,640030
+pi,problem-03-cross-platform-task-path,2,0,1,29841,1473,true,23,821022
+pi,problem-03-cross-platform-task-path,3,0,1,35001,1798,true,22,1532382
+claude,problem-04-import-error-after-refactor,1,0,1,367723,2353,true,53,2450
+claude,problem-04-import-error-after-refactor,2,0,1,413956,3018,true,54,2397
+claude,problem-04-import-error-after-refactor,3,0,1,530238,2791,true,69,2288
+codex,problem-04-import-error-after-refactor,1,0,1,56888,779,true,17,7367
+codex,problem-04-import-error-after-refactor,2,0,1,75227,1277,true,20,9982
+codex,problem-04-import-error-after-refactor,3,0,1,82629,1372,true,21,10245
+qwen,problem-04-import-error-after-refactor,1,0,1,187953,1281,true,32,19679
+qwen,problem-04-import-error-after-refactor,2,0,1,247057,1716,true,40,25987
+qwen,problem-04-import-error-after-refactor,3,0,1,469521,2329,true,53,38361
+opencode,problem-04-import-error-after-refactor,1,0,1,429308,6232,true,83,112617
+opencode,problem-04-import-error-after-refactor,2,0,1,74505,1352,true,23,24874
+opencode,problem-04-import-error-after-refactor,3,0,1,98267,1258,true,21,29695
+pi,problem-04-import-error-after-refactor,1,0,1,34909,1332,true,17,1334513
+pi,problem-04-import-error-after-refactor,2,0,1,97321,1986,true,29,2011659
+pi,problem-04-import-error-after-refactor,3,1,0,1590,71,true,5,84022
+claude,problem-05-mutable-default-cache,1,0,1,397686,2808,true,63,2563
+claude,problem-05-mutable-default-cache,2,0,1,896262,4143,true,108,2313
+claude,problem-05-mutable-default-cache,3,0,1,372906,2359,true,52,1638
+codex,problem-05-mutable-default-cache,1,0,1,82391,1446,true,24,18604
+codex,problem-05-mutable-default-cache,2,0,1,124336,1541,true,28,18789
+codex,problem-05-mutable-default-cache,3,0,1,62150,1261,true,19,11573
+qwen,problem-05-mutable-default-cache,1,0,1,211312,2355,true,43,27452
+qwen,problem-05-mutable-default-cache,2,0,1,190233,1887,true,36,23229
+qwen,problem-05-mutable-default-cache,3,0,1,236516,2805,true,46,33998
+opencode,problem-05-mutable-default-cache,1,0,1,92338,1264,true,27,34093
+opencode,problem-05-mutable-default-cache,2,0,1,99568,731,true,22,23051
+opencode,problem-05-mutable-default-cache,3,1,0,188167,2441,true,82,59093
+pi,problem-05-mutable-default-cache,1,0,1,20430,1228,true,17,1265813
+pi,problem-05-mutable-default-cache,2,0,1,46135,2582,true,53,2993786
+pi,problem-05-mutable-default-cache,3,0,1,9122,667,true,10,852046
+
+==================== GATE SUMMARY (full) ====================
+harness    pass/total  gate
+claude       14/15     OK(Mac/cloud viable)
+codex        15/15     OK(Mac/cloud viable)
+qwen         15/15     OK(Mac/cloud viable)
+opencode     14/15     OK(Mac/cloud viable)
+pi           13/15     OK(Mac/cloud viable)
+
+CSV: /workspace/harness-token-bench/results/results-full.csv

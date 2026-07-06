@@ -1,0 +1,91 @@
+[
+  {
+    "name": "exec_command",
+    "desc_chars": 82,
+    "params": [
+      "cmd",
+      "justification",
+      "login",
+      "max_output_tokens",
+      "prefix_rule",
+      "sandbox_permissions",
+      "shell",
+      "tty",
+      "workdir",
+      "yield_time_ms"
+    ],
+    "schema_chars": 1457
+  },
+  {
+    "name": "write_stdin",
+    "desc_chars": 80,
+    "params": [
+      "chars",
+      "max_output_tokens",
+      "session_id",
+      "yield_time_ms"
+    ],
+    "schema_chars": 644
+  },
+  {
+    "name": "update_plan",
+    "desc_chars": 157,
+    "params": [
+      "explanation",
+      "plan"
+    ],
+    "schema_chars": 526
+  },
+  {
+    "name": "request_user_input",
+    "desc_chars": 350,
+    "params": [
+      "autoResolutionMs",
+      "questions"
+    ],
+    "schema_chars": 1645
+  },
+  {
+    "name": "view_image",
+    "desc_chars": 124,
+    "params": [
+      "path"
+    ],
+    "schema_chars": 173
+  },
+  {
+    "name": "multi_agent_v1",
+    "desc_chars": 43,
+    "params": [],
+    "schema_chars": 2
+  },
+  {
+    "name": "get_goal",
+    "desc_chars": 122,
+    "params": [],
+    "schema_chars": 83
+  },
+  {
+    "name": "create_goal",
+    "desc_chars": 265,
+    "params": [
+      "objective",
+      "token_budget"
+    ],
+    "schema_chars": 424
+  },
+  {
+    "name": "update_goal",
+    "desc_chars": 1362,
+    "params": [
+      "status"
+    ],
+    "schema_chars": 497
+  },
+  {
+    "name": null,
+    "desc_chars": 0,
+    "params": [],
+    "schema_chars": 2
+  }
+]

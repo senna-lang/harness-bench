@@ -1,0 +1,621 @@
+{
+  "claude": {
+    "n_msgs": 2,
+    "instr_chars": 12260,
+    "tools": [
+      {
+        "name": "Agent",
+        "desc_chars": 1227,
+        "params": [
+          "description",
+          "prompt",
+          "subagent_type",
+          "model",
+          "run_in_background",
+          "isolation"
+        ],
+        "schema_chars": 1260
+      },
+      {
+        "name": "Bash",
+        "desc_chars": 1196,
+        "params": [
+          "command",
+          "timeout",
+          "description",
+          "run_in_background",
+          "dangerouslyDisableSandbox"
+        ],
+        "schema_chars": 1456
+      },
+      {
+        "name": "CronCreate",
+        "desc_chars": 2924,
+        "params": [
+          "cron",
+          "prompt",
+          "recurring",
+          "durable"
+        ],
+        "schema_chars": 987
+      },
+      {
+        "name": "CronDelete",
+        "desc_chars": 167,
+        "params": [
+          "id"
+        ],
+        "schema_chars": 219
+      },
+      {
+        "name": "CronList",
+        "desc_chars": 106,
+        "params": [],
+        "schema_chars": 126
+      },
+      {
+        "name": "DesignSync",
+        "desc_chars": 3724,
+        "params": [
+          "method",
+          "projectId",
+          "path",
+          "writes",
+          "deletes",
+          "planId",
+          "files",
+          "paths",
+          "name",
+          "assets",
+          "localDir",
+          "counts"
+        ],
+        "schema_chars": 5423
+      },
+      {
+        "name": "Edit",
+        "desc_chars": 360,
+        "params": [
+          "file_path",
+          "old_string",
+          "new_string",
+          "replace_all"
+        ],
+        "schema_chars": 584
+      },
+      {
+        "name": "EnterWorktree",
+        "desc_chars": 3031,
+        "params": [
+          "name",
+          "path"
+        ],
+        "schema_chars": 630
+      },
+      {
+        "name": "ExitWorktree",
+        "desc_chars": 1923,
+        "params": [
+          "action",
+          "discard_changes"
+        ],
+        "schema_chars": 502
+      },
+      {
+        "name": "NotebookEdit",
+        "desc_chars": 619,
+        "params": [
+          "notebook_path",
+          "cell_id",
+          "new_source",
+          "cell_type",
+          "edit_mode"
+        ],
+        "schema_chars": 981
+      },
+      {
+        "name": "Read",
+        "desc_chars": 838,
+        "params": [
+          "file_path",
+          "offset",
+          "limit",
+          "pages"
+        ],
+        "schema_chars": 776
+      },
+      {
+        "name": "ReportFindings",
+        "desc_chars": 574,
+        "params": [
+          "level",
+          "findings"
+        ],
+        "schema_chars": 1286
+      },
+      {
+        "name": "ScheduleWakeup",
+        "desc_chars": 2802,
+        "params": [
+          "delaySeconds",
+          "reason",
+          "prompt"
+        ],
+        "schema_chars": 820
+      },
+      {
+        "name": "SendMessage",
+        "desc_chars": 655,
+        "params": [
+          "to",
+          "summary",
+          "message"
+        ],
+        "schema_chars": 452
+      },
+      {
+        "name": "Skill",
+        "desc_chars": 1713,
+        "params": [
+          "skill",
+          "args"
+        ],
+        "schema_chars": 345
+      },
+      {
+        "name": "TaskCreate",
+        "desc_chars": 2146,
+        "params": [
+          "subject",
+          "description",
+          "activeForm",
+          "metadata"
+        ],
+        "schema_chars": 607
+      },
+      {
+        "name": "TaskGet",
+        "desc_chars": 732,
+        "params": [
+          "taskId"
+        ],
+        "schema_chars": 227
+      },
+      {
+        "name": "TaskList",
+        "desc_chars": 998,
+        "params": [],
+        "schema_chars": 126
+      },
+      {
+        "name": "TaskOutput",
+        "desc_chars": 1049,
+        "params": [
+          "task_id",
+          "block",
+          "timeout"
+        ],
+        "schema_chars": 465
+      },
+      {
+        "name": "TaskStop",
+        "desc_chars": 203,
+        "params": [
+          "task_id",
+          "shell_id"
+        ],
+        "schema_chars": 293
+      },
+      {
+        "name": "TaskUpdate",
+        "desc_chars": 2243,
+        "params": [
+          "taskId",
+          "subject",
+          "description",
+          "activeForm",
+          "status",
+          "addBlocks",
+          "addBlockedBy",
+          "owner",
+          "metadata"
+        ],
+        "schema_chars": 1168
+      },
+      {
+        "name": "WebFetch",
+        "desc_chars": 374,
+        "params": [
+          "url",
+          "prompt"
+        ],
+        "schema_chars": 336
+      },
+      {
+        "name": "WebSearch",
+        "desc_chars": 307,
+        "params": [
+          "query",
+          "allowed_domains",
+          "blocked_domains"
+        ],
+        "schema_chars": 499
+      },
+      {
+        "name": "Workflow",
+        "desc_chars": 18780,
+        "params": [
+          "script",
+          "name",
+          "description",
+          "title",
+          "args",
+          "scriptPath",
+          "resumeFromRunId"
+        ],
+        "schema_chars": 1833
+      },
+      {
+        "name": "Write",
+        "desc_chars": 240,
+        "params": [
+          "file_path",
+          "content"
+        ],
+        "schema_chars": 367
+      }
+    ],
+    "body_len": 85838
+  },
+  "codex": {
+    "n_msgs": 3,
+    "instr_chars": 6402,
+    "tools": [
+      {
+        "name": "exec_command",
+        "desc_chars": 82,
+        "params": [
+          "cmd",
+          "justification",
+          "login",
+          "max_output_tokens",
+          "prefix_rule",
+          "sandbox_permissions",
+          "shell",
+          "tty",
+          "workdir",
+          "yield_time_ms"
+        ],
+        "schema_chars": 1457
+      },
+      {
+        "name": "write_stdin",
+        "desc_chars": 80,
+        "params": [
+          "chars",
+          "max_output_tokens",
+          "session_id",
+          "yield_time_ms"
+        ],
+        "schema_chars": 644
+      },
+      {
+        "name": "update_plan",
+        "desc_chars": 157,
+        "params": [
+          "explanation",
+          "plan"
+        ],
+        "schema_chars": 526
+      },
+      {
+        "name": "request_user_input",
+        "desc_chars": 350,
+        "params": [
+          "autoResolutionMs",
+          "questions"
+        ],
+        "schema_chars": 1645
+      },
+      {
+        "name": "view_image",
+        "desc_chars": 124,
+        "params": [
+          "path"
+        ],
+        "schema_chars": 173
+      },
+      {
+        "name": "multi_agent_v1",
+        "desc_chars": 43,
+        "params": [],
+        "schema_chars": 2
+      },
+      {
+        "name": "get_goal",
+        "desc_chars": 122,
+        "params": [],
+        "schema_chars": 83
+      },
+      {
+        "name": "create_goal",
+        "desc_chars": 265,
+        "params": [
+          "objective",
+          "token_budget"
+        ],
+        "schema_chars": 424
+      },
+      {
+        "name": "update_goal",
+        "desc_chars": 1362,
+        "params": [
+          "status"
+        ],
+        "schema_chars": 497
+      },
+      {
+        "name": null,
+        "desc_chars": 0,
+        "params": [],
+        "schema_chars": 2
+      }
+    ],
+    "body_len": 28618
+  },
+  "opencode": {
+    "n_msgs": 2,
+    "instr_chars": 1476,
+    "tools": [
+      {
+        "name": "bash",
+        "desc_chars": 4628,
+        "params": [
+          "command",
+          "timeout",
+          "workdir"
+        ],
+        "schema_chars": 519
+      },
+      {
+        "name": "glob",
+        "desc_chars": 517,
+        "params": [
+          "pattern",
+          "path"
+        ],
+        "schema_chars": 526
+      },
+      {
+        "name": "grep",
+        "desc_chars": 657,
+        "params": [
+          "pattern",
+          "path",
+          "include"
+        ],
+        "schema_chars": 452
+      },
+      {
+        "name": "read",
+        "desc_chars": 1158,
+        "params": [
+          "filePath",
+          "offset",
+          "limit"
+        ],
+        "schema_chars": 508
+      },
+      {
+        "name": "webfetch",
+        "desc_chars": 750,
+        "params": [
+          "url",
+          "format",
+          "timeout"
+        ],
+        "schema_chars": 470
+      }
+    ],
+    "body_len": 12465
+  },
+  "pi": {
+    "n_msgs": 2,
+    "instr_chars": 2418,
+    "tools": [
+      {
+        "name": "read",
+        "desc_chars": 298,
+        "params": [
+          "path",
+          "offset",
+          "limit"
+        ],
+        "schema_chars": 323
+      },
+      {
+        "name": "bash",
+        "desc_chars": 248,
+        "params": [
+          "command",
+          "timeout"
+        ],
+        "schema_chars": 231
+      },
+      {
+        "name": "edit",
+        "desc_chars": 326,
+        "params": [
+          "path",
+          "edits"
+        ],
+        "schema_chars": 870
+      },
+      {
+        "name": "write",
+        "desc_chars": 127,
+        "params": [
+          "path",
+          "content"
+        ],
+        "schema_chars": 240
+      }
+    ],
+    "body_len": 5886
+  },
+  "qwen": {
+    "n_msgs": 4,
+    "instr_chars": 39378,
+    "tools": [
+      {
+        "name": "tool_search",
+        "desc_chars": 1030,
+        "params": [
+          "query",
+          "max_results"
+        ],
+        "schema_chars": 399
+      },
+      {
+        "name": "agent",
+        "desc_chars": 4369,
+        "params": [
+          "description",
+          "prompt",
+          "subagent_type",
+          "run_in_background"
+        ],
+        "schema_chars": 651
+      },
+      {
+        "name": "task_stop",
+        "desc_chars": 135,
+        "params": [
+          "task_id"
+        ],
+        "schema_chars": 221
+      },
+      {
+        "name": "send_message",
+        "desc_chars": 201,
+        "params": [
+          "task_id",
+          "message"
+        ],
+        "schema_chars": 322
+      },
+      {
+        "name": "skill",
+        "desc_chars": 2857,
+        "params": [
+          "skill"
+        ],
+        "schema_chars": 246
+      },
+      {
+        "name": "list_directory",
+        "desc_chars": 150,
+        "params": [
+          "path",
+          "ignore",
+          "file_filtering_options"
+        ],
+        "schema_chars": 776
+      },
+      {
+        "name": "read_file",
+        "desc_chars": 636,
+        "params": [
+          "file_path",
+          "offset",
+          "limit",
+          "pages"
+        ],
+        "schema_chars": 987
+      },
+      {
+        "name": "grep_search",
+        "desc_chars": 547,
+        "params": [
+          "pattern",
+          "glob",
+          "path",
+          "limit"
+        ],
+        "schema_chars": 557
+      },
+      {
+        "name": "glob",
+        "desc_chars": 543,
+        "params": [
+          "pattern",
+          "path"
+        ],
+        "schema_chars": 467
+      },
+      {
+        "name": "edit",
+        "desc_chars": 1518,
+        "params": [
+          "file_path",
+          "old_string",
+          "new_string",
+          "replace_all"
+        ],
+        "schema_chars": 889
+      },
+      {
+        "name": "write_file",
+        "desc_chars": 162,
+        "params": [
+          "file_path",
+          "content"
+        ],
+        "schema_chars": 321
+      },
+      {
+        "name": "run_shell_command",
+        "desc_chars": 4569,
+        "params": [
+          "command",
+          "is_background",
+          "timeout",
+          "description",
+          "directory"
+        ],
+        "schema_chars": 1029
+      },
+      {
+        "name": "todo_write",
+        "desc_chars": 9242,
+        "params": [
+          "todos"
+        ],
+        "schema_chars": 448
+      },
+      {
+        "name": "web_fetch",
+        "desc_chars": 1506,
+        "params": [
+          "url",
+          "prompt",
+          "format"
+        ],
+        "schema_chars": 470
+      },
+      {
+        "name": "monitor",
+        "desc_chars": 961,
+        "params": [
+          "command",
+          "description",
+          "max_events",
+          "idle_timeout_ms",
+          "directory"
+        ],
+        "schema_chars": 886
+      }
+    ],
+    "body_len": 79718
+  }
+}

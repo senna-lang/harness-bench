@@ -1,0 +1,15 @@
+claude,problem-01-tokenizer-regression,1,0,1,266012,2254,true,44,2419
+codex,problem-01-tokenizer-regression,1,0,1,158395,1497,true,27,21450
+qwen,problem-01-tokenizer-regression,1,1,0,27274,152,true,9,3095
+opencode,problem-01-tokenizer-regression,1,0,1,88970,1011,true,19,30334
+pi,problem-01-tokenizer-regression,1,1,0,11842,359,true,28,482317
+
+==================== GATE SUMMARY (smoke) ====================
+harness    pass/total  gate
+claude        1/1      OK(Mac/cloud viable)
+codex         1/1      OK(Mac/cloud viable)
+qwen          0/1      NG(model can't drive)
+opencode      1/1      OK(Mac/cloud viable)
+pi            0/1      NG(model can't drive)
+
+CSV: /workspace/harness-token-bench/results/results-smoke.csv

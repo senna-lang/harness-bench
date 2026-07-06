@@ -1,0 +1,50 @@
+{
+  "mode": "off",
+  "prefix_chars": 16419,
+  "turn1": {
+    "wall_s": 1.7685303688049316,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 4194,
+      "prompt_ms": 1349.488,
+      "prompt_per_token_ms": 0.3217663328564616,
+      "prompt_per_second": 3107.8453457904034,
+      "predicted_n": 50,
+      "predicted_ms": 363.632,
+      "predicted_per_token_ms": 7.27264,
+      "predicted_per_second": 137.50165001980022
+    },
+    "usage": {
+      "completion_tokens": 50,
+      "prompt_tokens": 4194,
+      "total_tokens": 4244,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "content": "I'll use a shell command to list the files in the current directory.\n<Bash command=\"ls -la\" description=\"List all files in the current directory with detailed information\" run_in_background=False dang"
+  },
+  "turn2": {
+    "wall_s": 1.6269793510437012,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 4257,
+      "prompt_ms": 1273.792,
+      "prompt_per_token_ms": 0.29922292694385716,
+      "prompt_per_second": 3341.989901019947,
+      "predicted_n": 44,
+      "predicted_ms": 313.1,
+      "predicted_per_token_ms": 7.115909090909091,
+      "predicted_per_second": 140.53018205046308
+    },
+    "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 4257,
+      "total_tokens": 4301,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "content": "I'll show you the current git log in one-line format.\n<Bash command=\"git log --oneline\" description=\"Show git log in one-line format\" run_in_background=False dangerouslyDisableSandbox=False>"
+  }
+}

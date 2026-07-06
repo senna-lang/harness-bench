@@ -1,0 +1,6 @@
+harness,problem,k,pytest_exit,pass,input_tokens,output_tokens,exact,wall_s,raw_bytes
+claude,problem-01-tokenizer-regression,1,0,1,266012,2254,true,44,2419
+codex,problem-01-tokenizer-regression,1,0,1,158395,1497,true,27,21450
+qwen,problem-01-tokenizer-regression,1,1,0,27274,152,true,9,3095
+opencode,problem-01-tokenizer-regression,1,0,1,88970,1011,true,19,30334
+pi,problem-01-tokenizer-regression,1,1,0,11842,359,true,28,482317

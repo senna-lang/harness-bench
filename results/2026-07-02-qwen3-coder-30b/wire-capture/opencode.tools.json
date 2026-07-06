@@ -1,0 +1,99 @@
+[
+  {
+    "name": "bash",
+    "desc_chars": 4628,
+    "params": [
+      "command",
+      "timeout",
+      "workdir"
+    ],
+    "schema_chars": 519
+  },
+  {
+    "name": "edit",
+    "desc_chars": 1369,
+    "params": [
+      "filePath",
+      "oldString",
+      "newString",
+      "replaceAll"
+    ],
+    "schema_chars": 526
+  },
+  {
+    "name": "glob",
+    "desc_chars": 517,
+    "params": [
+      "pattern",
+      "path"
+    ],
+    "schema_chars": 526
+  },
+  {
+    "name": "grep",
+    "desc_chars": 657,
+    "params": [
+      "pattern",
+      "path",
+      "include"
+    ],
+    "schema_chars": 452
+  },
+  {
+    "name": "read",
+    "desc_chars": 1158,
+    "params": [
+      "filePath",
+      "offset",
+      "limit"
+    ],
+    "schema_chars": 508
+  },
+  {
+    "name": "skill",
+    "desc_chars": 399,
+    "params": [
+      "name"
+    ],
+    "schema_chars": 205
+  },
+  {
+    "name": "task",
+    "desc_chars": 3019,
+    "params": [
+      "description",
+      "prompt",
+      "subagent_type",
+      "task_id",
+      "command"
+    ],
+    "schema_chars": 757
+  },
+  {
+    "name": "todowrite",
+    "desc_chars": 2012,
+    "params": [
+      "todos"
+    ],
+    "schema_chars": 570
+  },
+  {
+    "name": "webfetch",
+    "desc_chars": 750,
+    "params": [
+      "url",
+      "format",
+      "timeout"
+    ],
+    "schema_chars": 470
+  },
+  {
+    "name": "write",
+    "desc_chars": 623,
+    "params": [
+      "content",
+      "filePath"
+    ],
+    "schema_chars": 334
+  }
+]

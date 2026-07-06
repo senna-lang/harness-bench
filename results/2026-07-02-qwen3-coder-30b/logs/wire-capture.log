@@ -1,0 +1,78 @@
+==== claude ====
+  exit=0 stdout_bytes=2298
+==== codex ====
+  exit=0 stdout_bytes=10862
+==== qwen ====
+  exit=0 stdout_bytes=26674
+==== opencode ====
+  exit=0 stdout_bytes=26056
+==== pi ====
+  exit=0 stdout_bytes=1555871
+done. captures in /workspace/harness-token-bench/results/wire-capture
+total 6844
+drwxr-xr-x 2 root root    4096 Jul  2 06:13 .
+drwxr-xr-x 3 root root   12288 Jul  2 06:09 ..
+-rw-r--r-- 1 root root     635 Jul  2 06:10 claude.000001.req.raw
+-rw-r--r-- 1 root root   66122 Jul  2 06:10 claude.000001.resp.raw
+-rw-r--r-- 1 root root     144 Jul  2 06:10 claude.000002.req.raw
+-rw-r--r-- 1 root root     117 Jul  2 06:10 claude.000002.resp.raw
+-rw-r--r-- 1 root root 1329002 Jul  2 06:11 claude.000003.req.raw
+-rw-r--r-- 1 root root   83407 Jul  2 06:11 claude.000003.resp.raw
+-rw-r--r-- 1 root root   86727 Jul  2 06:10 claude.000004.req.raw
+-rw-r--r-- 1 root root    6960 Jul  2 06:10 claude.000004.resp.raw
+-rw-r--r-- 1 root root       0 Jul  2 06:10 claude.stderr.txt
+-rw-r--r-- 1 root root    2298 Jul  2 06:11 claude.stdout.json
+-rw-r--r-- 1 root root     635 Jul  2 06:11 codex.000001.req.raw
+-rw-r--r-- 1 root root   66122 Jul  2 06:11 codex.000001.resp.raw
+-rw-r--r-- 1 root root   29759 Jul  2 06:11 codex.000002.req.raw
+-rw-r--r-- 1 root root   37811 Jul  2 06:11 codex.000002.resp.raw
+-rw-r--r-- 1 root root   30111 Jul  2 06:11 codex.000003.req.raw
+-rw-r--r-- 1 root root   29788 Jul  2 06:11 codex.000003.resp.raw
+-rw-r--r-- 1 root root   30469 Jul  2 06:11 codex.000004.req.raw
+-rw-r--r-- 1 root root   29712 Jul  2 06:11 codex.000004.resp.raw
+-rw-r--r-- 1 root root   32057 Jul  2 06:11 codex.000005.req.raw
+-rw-r--r-- 1 root root   29783 Jul  2 06:11 codex.000005.resp.raw
+-rw-r--r-- 1 root root   34355 Jul  2 06:11 codex.000006.req.raw
+-rw-r--r-- 1 root root   29704 Jul  2 06:11 codex.000006.resp.raw
+-rw-r--r-- 1 root root   34737 Jul  2 06:11 codex.000007.req.raw
+-rw-r--r-- 1 root root   29724 Jul  2 06:11 codex.000007.resp.raw
+-rw-r--r-- 1 root root   35266 Jul  2 06:11 codex.000008.req.raw
+-rw-r--r-- 1 root root   30106 Jul  2 06:11 codex.000008.resp.raw
+-rw-r--r-- 1 root root   35690 Jul  2 06:11 codex.000009.req.raw
+-rw-r--r-- 1 root root   56856 Jul  2 06:11 codex.000009.resp.raw
+-rw-r--r-- 1 root root   36171 Jul  2 06:11 codex.000010.req.raw
+-rw-r--r-- 1 root root   29788 Jul  2 06:11 codex.000010.resp.raw
+-rw-r--r-- 1 root root   37155 Jul  2 06:11 codex.000011.req.raw
+-rw-r--r-- 1 root root   30106 Jul  2 06:11 codex.000011.resp.raw
+-rw-r--r-- 1 root root   37573 Jul  2 06:11 codex.000012.req.raw
+-rw-r--r-- 1 root root   31185 Jul  2 06:11 codex.000012.resp.raw
+-rw-r--r-- 1 root root   38143 Jul  2 06:11 codex.000013.req.raw
+-rw-r--r-- 1 root root   55819 Jul  2 06:12 codex.000013.resp.raw
+-rw-r--r-- 1 root root   38375 Jul  2 06:12 codex.000014.req.raw
+-rw-r--r-- 1 root root   65236 Jul  2 06:12 codex.000014.resp.raw
+-rw-r--r-- 1 root root     157 Jul  2 06:12 codex.stderr.txt
+-rw-r--r-- 1 root root   10862 Jul  2 06:12 codex.stdout.json
+-rw-r--r-- 1 root root     820 Jul  2 06:12 opencode.000001.req.raw
+-rw-r--r-- 1 root root   66289 Jul  2 06:12 opencode.000001.resp.raw
+-rw-r--r-- 1 root root  466249 Jul  2 06:13 opencode.000002.req.raw
+-rw-r--r-- 1 root root  358974 Jul  2 06:13 opencode.000002.resp.raw
+-rw-r--r-- 1 root root   31614 Jul  2 06:12 opencode.000003.req.raw
+-rw-r--r-- 1 root root    8164 Jul  2 06:12 opencode.000003.resp.raw
+-rw-r--r-- 1 root root       0 Jul  2 06:12 opencode.stderr.txt
+-rw-r--r-- 1 root root   26056 Jul  2 06:13 opencode.stdout.json
+-rw-r--r-- 1 root root    1005 Jul  2 06:13 pi.000001.req.raw
+-rw-r--r-- 1 root root   66456 Jul  2 06:13 pi.000001.resp.raw
+-rw-r--r-- 1 root root  144379 Jul  2 06:13 pi.000002.req.raw
+-rw-r--r-- 1 root root  220825 Jul  2 06:13 pi.000002.resp.raw
+-rw-r--r-- 1 root root   12057 Jul  2 06:13 pi.000003.req.raw
+-rw-r--r-- 1 root root    4731 Jul  2 06:13 pi.000003.resp.raw
+-rw-r--r-- 1 root root     133 Jul  2 06:13 pi.stderr.txt
+-rw-r--r-- 1 root root 1555871 Jul  2 06:13 pi.stdout.json
+-rw-r--r-- 1 root root     635 Jul  2 06:12 qwen.000001.req.raw
+-rw-r--r-- 1 root root   66122 Jul  2 06:12 qwen.000001.resp.raw
+-rw-r--r-- 1 root root 1045530 Jul  2 06:12 qwen.000002.req.raw
+-rw-r--r-- 1 root root  145248 Jul  2 06:12 qwen.000002.resp.raw
+-rw-r--r-- 1 root root       0 Jul  2 06:12 qwen.stderr.txt
+-rw-r--r-- 1 root root   26674 Jul  2 06:12 qwen.stdout.json
+-rw-r--r-- 1 root root      87 Jul  2 06:09 smoketest.000001.req.raw
+-rw-r--r-- 1 root root    1019 Jul  2 06:09 smoketest.000001.resp.raw

@@ -1,0 +1,39 @@
+[
+  {
+    "name": "read",
+    "desc_chars": 298,
+    "params": [
+      "path",
+      "offset",
+      "limit"
+    ],
+    "schema_chars": 323
+  },
+  {
+    "name": "bash",
+    "desc_chars": 248,
+    "params": [
+      "command",
+      "timeout"
+    ],
+    "schema_chars": 231
+  },
+  {
+    "name": "edit",
+    "desc_chars": 326,
+    "params": [
+      "path",
+      "edits"
+    ],
+    "schema_chars": 870
+  },
+  {
+    "name": "write",
+    "desc_chars": 127,
+    "params": [
+      "path",
+      "content"
+    ],
+    "schema_chars": 240
+  }
+]

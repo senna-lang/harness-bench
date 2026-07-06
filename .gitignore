@@ -1,0 +1,16 @@
+# external clone (rasbt/local-coding-agent-evals) — bootstrapped by pod-bootstrap.sh, not vendored
+local-coding-agent-evals/
+
+# python caches
+**/__pycache__/
+*.pyc
+
+# private working notes (never published)
+internal-docs/
+
+# Results: commit the SUMMARY, not the verbose raw dumps.
+# Kept in git: manifest.json, results-*.csv, per-run README.md, wire-capture
+# extracts (system prompts / tool defs / summary.json), cache-verify/, logs/.
+# Ignored: the raw per-run agent transcripts and raw HTTP-capture bytes (~31MB,
+# reproducible by re-running scripts/run-bench.sh + scripts/wire-capture.sh).
+results/**/raw/

@@ -1,0 +1,150 @@
+[
+  {
+    "name": "tool_search",
+    "desc_chars": 1030,
+    "params": [
+      "query",
+      "max_results"
+    ],
+    "schema_chars": 399
+  },
+  {
+    "name": "agent",
+    "desc_chars": 4369,
+    "params": [
+      "description",
+      "prompt",
+      "subagent_type",
+      "run_in_background"
+    ],
+    "schema_chars": 651
+  },
+  {
+    "name": "task_stop",
+    "desc_chars": 135,
+    "params": [
+      "task_id"
+    ],
+    "schema_chars": 221
+  },
+  {
+    "name": "send_message",
+    "desc_chars": 201,
+    "params": [
+      "task_id",
+      "message"
+    ],
+    "schema_chars": 322
+  },
+  {
+    "name": "skill",
+    "desc_chars": 2857,
+    "params": [
+      "skill"
+    ],
+    "schema_chars": 246
+  },
+  {
+    "name": "list_directory",
+    "desc_chars": 150,
+    "params": [
+      "path",
+      "ignore",
+      "file_filtering_options"
+    ],
+    "schema_chars": 776
+  },
+  {
+    "name": "read_file",
+    "desc_chars": 636,
+    "params": [
+      "file_path",
+      "offset",
+      "limit",
+      "pages"
+    ],
+    "schema_chars": 987
+  },
+  {
+    "name": "grep_search",
+    "desc_chars": 547,
+    "params": [
+      "pattern",
+      "glob",
+      "path",
+      "limit"
+    ],
+    "schema_chars": 557
+  },
+  {
+    "name": "glob",
+    "desc_chars": 543,
+    "params": [
+      "pattern",
+      "path"
+    ],
+    "schema_chars": 467
+  },
+  {
+    "name": "edit",
+    "desc_chars": 1518,
+    "params": [
+      "file_path",
+      "old_string",
+      "new_string",
+      "replace_all"
+    ],
+    "schema_chars": 889
+  },
+  {
+    "name": "write_file",
+    "desc_chars": 162,
+    "params": [
+      "file_path",
+      "content"
+    ],
+    "schema_chars": 321
+  },
+  {
+    "name": "run_shell_command",
+    "desc_chars": 4569,
+    "params": [
+      "command",
+      "is_background",
+      "timeout",
+      "description",
+      "directory"
+    ],
+    "schema_chars": 1029
+  },
+  {
+    "name": "todo_write",
+    "desc_chars": 9242,
+    "params": [
+      "todos"
+    ],
+    "schema_chars": 448
+  },
+  {
+    "name": "web_fetch",
+    "desc_chars": 1506,
+    "params": [
+      "url",
+      "prompt",
+      "format"
+    ],
+    "schema_chars": 470
+  },
+  {
+    "name": "monitor",
+    "desc_chars": 961,
+    "params": [
+      "command",
+      "description",
+      "max_events",
+      "idle_timeout_ms",
+      "directory"
+    ],
+    "schema_chars": 886
+  }
+]

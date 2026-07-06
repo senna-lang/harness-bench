@@ -1,0 +1,27 @@
+{
+  "run_id": "2026-07-01-qwen2.5-coder-14b-mac-pilot",
+  "date": "2026-07-01",
+  "modes": ["pilot"],
+  "model": {
+    "display": "Qwen2.5-Coder-14B",
+    "ollama_tag": "qwen2.5-coder:14b",
+    "bench_name": "qwen25c-14b-bench"
+  },
+  "hardware": {
+    "provider": "local",
+    "machine": "Mac (Apple Silicon)"
+  },
+  "harness_versions": {
+    "claude": "2.1.197",
+    "codex": "0.142.5",
+    "qwen": "0.19.3",
+    "pi": "0.80.2",
+    "opencode": "1.16.0"
+  },
+  "outcome": "GATE NG",
+  "notes": [
+    "Mac ローカルでの下ごしらえ smoke（隔離フラグ検証込み）。`-iso` は config 隔離あり版。",
+    "14B は 5 harness とも tool-call を JSON テキストとして吐いて停止し gate NG。これを受けて RunPod GPU + Qwen3-Coder-30B へ移行した（→ 2026-07-02-qwen3-coder-30b）。",
+    "harness version は Mac の npm-latest 解決値で、pod（2026-07-02）とは qwen/pi/opencode で差異あり。"
+  ]
+}

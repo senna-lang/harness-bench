@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Agent",
+    "desc_chars": 1227,
+    "params": [
+      "description",
+      "prompt",
+      "subagent_type",
+      "model",
+      "run_in_background",
+      "isolation"
+    ],
+    "schema_chars": 1260
+  },
+  {
+    "name": "Bash",
+    "desc_chars": 1196,
+    "params": [
+      "command",
+      "timeout",
+      "description",
+      "run_in_background",
+      "dangerouslyDisableSandbox"
+    ],
+    "schema_chars": 1456
+  },
+  {
+    "name": "CronCreate",
+    "desc_chars": 2924,
+    "params": [
+      "cron",
+      "prompt",
+      "recurring",
+      "durable"
+    ],
+    "schema_chars": 987
+  },
+  {
+    "name": "CronDelete",
+    "desc_chars": 167,
+    "params": [
+      "id"
+    ],
+    "schema_chars": 219
+  },
+  {
+    "name": "CronList",
+    "desc_chars": 106,
+    "params": [],
+    "schema_chars": 126
+  },
+  {
+    "name": "DesignSync",
+    "desc_chars": 3724,
+    "params": [
+      "method",
+      "projectId",
+      "path",
+      "writes",
+      "deletes",
+      "planId",
+      "files",
+      "paths",
+      "name",
+      "assets",
+      "localDir",
+      "counts"
+    ],
+    "schema_chars": 5423
+  },
+  {
+    "name": "Edit",
+    "desc_chars": 360,
+    "params": [
+      "file_path",
+      "old_string",
+      "new_string",
+      "replace_all"
+    ],
+    "schema_chars": 584
+  },
+  {
+    "name": "EnterWorktree",
+    "desc_chars": 3031,
+    "params": [
+      "name",
+      "path"
+    ],
+    "schema_chars": 630
+  },
+  {
+    "name": "ExitWorktree",
+    "desc_chars": 1923,
+    "params": [
+      "action",
+      "discard_changes"
+    ],
+    "schema_chars": 502
+  },
+  {
+    "name": "NotebookEdit",
+    "desc_chars": 619,
+    "params": [
+      "notebook_path",
+      "cell_id",
+      "new_source",
+      "cell_type",
+      "edit_mode"
+    ],
+    "schema_chars": 981
+  },
+  {
+    "name": "Read",
+    "desc_chars": 838,
+    "params": [
+      "file_path",
+      "offset",
+      "limit",
+      "pages"
+    ],
+    "schema_chars": 776
+  },
+  {
+    "name": "ReportFindings",
+    "desc_chars": 574,
+    "params": [
+      "level",
+      "findings"
+    ],
+    "schema_chars": 1286
+  },
+  {
+    "name": "ScheduleWakeup",
+    "desc_chars": 2802,
+    "params": [
+      "delaySeconds",
+      "reason",
+      "prompt"
+    ],
+    "schema_chars": 820
+  },
+  {
+    "name": "SendMessage",
+    "desc_chars": 655,
+    "params": [
+      "to",
+      "summary",
+      "message"
+    ],
+    "schema_chars": 452
+  },
+  {
+    "name": "Skill",
+    "desc_chars": 1713,
+    "params": [
+      "skill",
+      "args"
+    ],
+    "schema_chars": 345
+  },
+  {
+    "name": "TaskCreate",
+    "desc_chars": 2146,
+    "params": [
+      "subject",
+      "description",
+      "activeForm",
+      "metadata"
+    ],
+    "schema_chars": 607
+  },
+  {
+    "name": "TaskGet",
+    "desc_chars": 732,
+    "params": [
+      "taskId"
+    ],
+    "schema_chars": 227
+  },
+  {
+    "name": "TaskList",
+    "desc_chars": 998,
+    "params": [],
+    "schema_chars": 126
+  },
+  {
+    "name": "TaskOutput",
+    "desc_chars": 1049,
+    "params": [
+      "task_id",
+      "block",
+      "timeout"
+    ],
+    "schema_chars": 465
+  },
+  {
+    "name": "TaskStop",
+    "desc_chars": 203,
+    "params": [
+      "task_id",
+      "shell_id"
+    ],
+    "schema_chars": 293
+  },
+  {
+    "name": "TaskUpdate",
+    "desc_chars": 2243,
+    "params": [
+      "taskId",
+      "subject",
+      "description",
+      "activeForm",
+      "status",
+      "addBlocks",
+      "addBlockedBy",
+      "owner",
+      "metadata"
+    ],
+    "schema_chars": 1168
+  },
+  {
+    "name": "WebFetch",
+    "desc_chars": 374,
+    "params": [
+      "url",
+      "prompt"
+    ],
+    "schema_chars": 336
+  },
+  {
+    "name": "WebSearch",
+    "desc_chars": 307,
+    "params": [
+      "query",
+      "allowed_domains",
+      "blocked_domains"
+    ],
+    "schema_chars": 499
+  },
+  {
+    "name": "Workflow",
+    "desc_chars": 18780,
+    "params": [
+      "script",
+      "name",
+      "description",
+      "title",
+      "args",
+      "scriptPath",
+      "resumeFromRunId"
+    ],
+    "schema_chars": 1833
+  },
+  {
+    "name": "Write",
+    "desc_chars": 240,
+    "params": [
+      "file_path",
+      "content"
+    ],
+    "schema_chars": 367
+  }
+]

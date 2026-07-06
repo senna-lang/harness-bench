@@ -1,0 +1,54 @@
+{
+  "run_id": "2026-07-02-qwen3-coder-30b",
+  "date": "2026-07-02",
+  "modes": ["smoke", "full"],
+  "k": { "smoke": 1, "full": 3 },
+  "model": {
+    "display": "Qwen3-Coder-30B-A3B",
+    "ollama_tag": "qwen3-coder:30b",
+    "bench_name": "qwen3c-30b-bench",
+    "num_ctx": 32768,
+    "temperature": 0
+  },
+  "hardware": {
+    "provider": "RunPod",
+    "gpu": "RTX A6000 48GB",
+    "note": "Community Cloud, ~$0.33/hr"
+  },
+  "runtime": {
+    "server": "ollama",
+    "harness_launcher": "ollama launch <harness> --model qwen3c-30b-bench",
+    "endpoint": "http://127.0.0.1:11434"
+  },
+  "problems": [
+    "problem-01-tokenizer-regression",
+    "problem-02-shell-command-injection",
+    "problem-03-cross-platform-task-path",
+    "problem-04-import-error-after-refactor",
+    "problem-05-mutable-default-cache"
+  ],
+  "problem_pack": {
+    "repo": "https://github.com/rasbt/local-coding-agent-evals",
+    "path": "agent-problem-pack"
+  },
+  "harness_versions": {
+    "claude": "2.1.197",
+    "codex": "0.142.5",
+    "qwen": "0.15.10",
+    "pi": "0.74.2",
+    "opencode": "1.17.13"
+  },
+  "harness_packages": {
+    "claude": "@anthropic-ai/claude-code",
+    "codex": "@openai/codex",
+    "qwen": "@qwen-code/qwen-code",
+    "pi": "@earendil-works/pi-coding-agent",
+    "opencode": "opencode-ai"
+  },
+  "notes": [
+    "Versions were captured on the pod at bench time (2026-07-02) via `<harness> --version`; npm-latest at a later date will differ.",
+    "smoke = gate check (problem-01, k=1). full = production data (5 problems, k=3, 5 harnesses = 75 runs).",
+    "wire-capture/ holds the raw first-turn HTTP bodies + extracted system prompts / tool definitions for the same 5 harnesses.",
+    "cache-verify/ holds the llama.cpp prefix-cache on/off experiment (separate from the ollama bench runs)."
+  ]
+}
